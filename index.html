@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .first-block{
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+        }
+        .second-block{
+            width: 100px;
+            height: 150px;
+            background-color: black;
+        }
+        .third-block{
+            width: 130px;
+            height: 100px;
+            background-color: #098;
+        }
+         #gameArea {
+      position: relative;
+      width: 400px;
+      height: 300px;
+      border: 2px solid #333;
+      margin: 20px auto;
+    }
+
+    #target {
+      position: absolute;
+      padding: 10px 15px;
+      cursor: pointer;
+    }
+    </style>
+</head>
+<body>
+    <div class="first-block"></div>
+    <div class="second-block"></div>
+    <div class="third-block"></div>
+
+     <h2>Натискай на кнопку!</h2>
+  <p>Час: <span id="time">10</span> c</p>
+  <p>Очки: <span id="score">0</span></p>
+  <p>Кількість натисків: <span id="clicks">0</span></p>
+
+  <div id="gameArea">
+    <button id="target">Натисни мене</button>
+  </div>
+
+  <h2>Контроль часу</h2>
+<input type="number" id="timeInput" placeholder="Введіть час у секундах">
+<button onclick="startTimer()">Почати</button>
+    <script src="./index.js"></script>
+</body>
+</html>
